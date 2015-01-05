@@ -5,7 +5,7 @@ In junior year of the under graduation, I was the Editor of the Student Associat
 **1. Textrix Event Poster**
 ![Textrix](https://raw.githubusercontent.com/rajeshsurana/EditorWork/master/TEXTTRIX2K10.jpg)
 
-**2. Hardware workshop Poster**
+**2. Hardware Workshop Poster**
 ![Hardware Workshop](https://raw.githubusercontent.com/rajeshsurana/EditorWork/master/HardwareWorkshop.jpg)
 
 **3. Certificate**
