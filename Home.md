@@ -1,4 +1,4 @@
-# Welcome to the EditorWork wiki!
+# Welcome to the Editor Portfolio wiki!
 
 In junior year of the under graduation, I was the Editor of the Student Association of Information Technology. As an Editor I designed Event posters, certificates and mementos. Here are some of my creations-
 
